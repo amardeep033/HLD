@@ -764,3 +764,8 @@ Sometimes they're the same value. Sometimes they're different. Either way, both 
 | Purpose | Correlate logs, give to client | Link spans across services in tracing backend |
 | Where it lives | Your logs and response headers | Tracing system (Jaeger, Tempo) |
 | Automatically propagated | No — you pass it manually | Yes — OTel SDK handles this |
+
+
+
+
+Sampling means keeping only a portion of your telemetry instead of all of it, to control volume, storage cost and backend load. It mainly applies to traces, which are the highest-volume signal, and sometimes to logs. Metrics usually aren’t sampled because they’re already aggregated.
